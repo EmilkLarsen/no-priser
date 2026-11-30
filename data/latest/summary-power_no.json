@@ -1,12 +1,12 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "chains": {
   "power_no": {
-   "products": 37635,
+   "products": 37602,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 18,
-   "seconds": 17118.9
+   "expired": 24,
+   "seconds": 17106.2
   }
  }
 }
