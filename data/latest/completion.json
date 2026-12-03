@@ -1,20 +1,20 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "detail": {
   "byggmakker_no": {
    "rows": 52199,
    "complete": false
   },
   "byggmax_no": {
-   "rows": 5606,
+   "rows": 5591,
    "complete": true
   },
   "monter_no": {
-   "rows": 33212,
+   "rows": 33330,
    "complete": true
   },
   "power_no": {
-   "rows": 38100,
+   "rows": 38102,
    "complete": true
   }
  }
