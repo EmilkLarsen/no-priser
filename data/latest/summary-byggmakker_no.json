@@ -1,12 +1,12 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "chains": {
   "byggmakker_no": {
-   "products": 31310,
+   "products": 30127,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 558.7
+   "seconds": 18001.5
   }
  }
 }
