@@ -1,12 +1,8 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "chains": {
   "power_no": {
-   "products": 37572,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 39,
-   "seconds": 17157.5
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
