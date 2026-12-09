@@ -1,34 +1,30 @@
 {
- "date": "2026-12-08",
- "total_rows": 130276,
+ "date": "2026-12-09",
+ "total_rows": 130259,
  "chains": {
   "byggmax_no": {
-   "products": 5580,
+   "products": 5583,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 5,
-   "seconds": 2629.4
+   "expired": 1,
+   "seconds": 2535.4
   },
   "byggmakker_no": {
-   "products": 31274,
+   "products": 30107,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 567.6
+   "seconds": 18001.3
   },
   "monter_no": {
-   "products": 32202,
+   "products": 32197,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 7,
-   "seconds": 15756.0
+   "expired": 22,
+   "seconds": 15685.0
   },
   "power_no": {
-   "products": 37572,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 39,
-   "seconds": 17157.5
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
