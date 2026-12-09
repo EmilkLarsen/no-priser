@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "chains": {
   "power_no": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  }
 }
