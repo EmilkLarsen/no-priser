@@ -1,8 +1,12 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "chains": {
   "power_no": {
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "products": 37551,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 59,
+   "seconds": 17325.1
   }
  }
 }
