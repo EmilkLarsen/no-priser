@@ -1,13 +1,13 @@
 {
  "date": "2026-12-10",
- "total_rows": 130259,
+ "total_rows": 129844,
  "chains": {
   "byggmax_no": {
-   "products": 5583,
+   "products": 5620,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 1,
-   "seconds": 2535.4
+   "expired": 2,
+   "seconds": 2542.3
   },
   "byggmakker_no": {
    "products": 31273,
@@ -17,14 +17,18 @@
    "seconds": 573.1
   },
   "monter_no": {
-   "products": 32197,
+   "products": 32196,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 22,
-   "seconds": 15685.0
+   "expired": 425,
+   "seconds": 15665.1
   },
   "power_no": {
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "products": 37551,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 59,
+   "seconds": 17325.1
   }
  }
 }
