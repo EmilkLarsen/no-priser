@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "total_rows": 130259,
  "chains": {
   "byggmax_no": {
@@ -10,11 +10,11 @@
    "seconds": 2535.4
   },
   "byggmakker_no": {
-   "products": 30107,
+   "products": 31273,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18001.3
+   "seconds": 573.1
   },
   "monter_no": {
    "products": 32197,
@@ -24,7 +24,7 @@
    "seconds": 15685.0
   },
   "power_no": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  }
 }
