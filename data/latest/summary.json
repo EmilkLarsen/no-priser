@@ -3,18 +3,18 @@
  "total_rows": 129427,
  "chains": {
   "byggmakker_no": {
-   "products": 30090,
+   "products": 31262,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18001.5
+   "seconds": 574.4
   },
   "byggmax_no": {
    "products": 5627,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 2642.2
+   "seconds": 2626.2
   },
   "power_no": {
    "products": 37463,
