@@ -1,12 +1,12 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "chains": {
   "monter_no": {
-   "products": 32159,
+   "products": 32155,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 3,
-   "seconds": 15713.0
+   "expired": 6,
+   "seconds": 15711.6
   }
  }
 }
