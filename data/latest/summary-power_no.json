@@ -2,7 +2,11 @@
  "date": "2026-12-22",
  "chains": {
   "power_no": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 37323,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 25,
+   "seconds": 16995.9
   }
  }
 }
