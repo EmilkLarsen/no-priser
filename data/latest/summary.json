@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "total_rows": 128261,
+ "total_rows": 128268,
  "chains": {
   "byggmax_no": {
    "products": 5579,
@@ -10,7 +10,11 @@
    "seconds": 2525.7
   },
   "power_no": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 37299,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 16956.0
   },
   "monter_no": {
    "products": 32233,
