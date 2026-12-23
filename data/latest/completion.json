@@ -3,7 +3,7 @@
  "detail": {
   "byggmakker_no": {
    "rows": 52313,
-   "complete": false
+   "complete": true
   },
   "byggmax_no": {
    "rows": 5632,
