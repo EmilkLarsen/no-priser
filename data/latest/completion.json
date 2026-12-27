@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "detail": {
   "byggmakker_no": {
    "rows": 52314,
@@ -10,11 +10,11 @@
    "complete": true
   },
   "monter_no": {
-   "rows": 32318,
+   "rows": 32313,
    "complete": true
   },
   "power_no": {
-   "rows": 37807,
+   "rows": 37781,
    "complete": true
   }
  }
