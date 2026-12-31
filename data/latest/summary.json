@@ -1,34 +1,34 @@
 {
- "date": "2026-12-30",
- "total_rows": 127954,
+ "date": "2026-12-31",
+ "total_rows": 127943,
  "chains": {
   "byggmax_no": {
    "products": 5579,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 1,
-   "seconds": 2550.8
+   "seconds": 2523.1
   },
   "power_no": {
-   "products": 37258,
+   "products": 37228,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 75,
-   "seconds": 17001.2
+   "expired": 23,
+   "seconds": 17038.8
   },
   "monter_no": {
    "products": 32219,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 11,
-   "seconds": 15842.1
+   "expired": 4,
+   "seconds": 15665.8
   },
   "byggmakker_no": {
-   "products": 31271,
+   "products": 30134,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 563.7
+   "seconds": 18002.0
   }
  }
 }
